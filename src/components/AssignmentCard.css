@@ -1,0 +1,220 @@
+.assignment-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    border: 2px solid var(--light-gray);
+    transition: all var(--transition-base);
+    animation: fadeIn var(--transition-slow);
+}
+
+.assignment-card:hover {
+    border-color: var(--primary-blue-light);
+    box-shadow: var(--shadow-lg);
+    transform: translateX(4px);
+}
+
+.assignment-card.late-card {
+    border-left: 4px solid #f59e0b;
+    background: linear-gradient(to right, #fffbeb 0%, var(--white) 20%);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--light-gray);
+}
+
+.student-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.student-name {
+    font-size: 1.25rem;
+    margin: 0;
+    color: var(--primary-blue-dark);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.date-badge {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    font-weight: 500;
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: var(--spacing-xs);
+    border-radius: var(--radius-sm);
+    transition: all var(--transition-fast);
+    opacity: 0.6;
+}
+
+.delete-btn:hover {
+    opacity: 1;
+    background: #fee2e2;
+    transform: scale(1.1);
+}
+
+.scores-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.score-item {
+    background: var(--off-white);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.score-label {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+}
+
+.score-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+.percentage-section {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-lg);
+    background: var(--gradient-primary);
+}
+
+.grade-letter {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--white);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    min-width: 60px;
+    text-align: center;
+}
+
+.percentage-info {
+    flex: 1;
+}
+
+.percentage-label {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.percentage-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--white);
+}
+
+/* Grade Color Variations */
+.grade-a {
+    background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+}
+
+.grade-b {
+    background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);
+}
+
+.grade-c {
+    background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+}
+
+.grade-d {
+    background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+}
+
+.grade-f {
+    background: linear-gradient(135deg, #991b1b 0%, #dc2626 100%);
+}
+
+.message-section {
+    background: #eff6ff;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+    border-left: 3px solid var(--primary-blue-light);
+}
+
+.message-label {
+    font-weight: 600;
+    color: var(--primary-blue-dark);
+    margin-bottom: var(--spacing-xs);
+    font-size: 0.9rem;
+}
+
+.message-text {
+    color: var(--text-dark);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.late-section {
+    background: #fffbeb;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    border: 2px solid #fbbf24;
+}
+
+.late-badge {
+    display: inline-block;
+    background: #f59e0b;
+    color: var(--white);
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--spacing-sm);
+}
+
+.late-reason {
+    color: var(--text-dark);
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.late-reason strong {
+    color: #92400e;
+}
+
+@media (max-width: 768px) {
+    .scores-section {
+        grid-template-columns: 1fr;
+    }
+
+    .percentage-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .grade-letter {
+        margin-bottom: var(--spacing-sm);
+    }
+}
